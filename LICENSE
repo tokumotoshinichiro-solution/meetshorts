@@ -1,201 +1,189 @@
-                                 Apache License
-                           Version 2.0, January 2004
-                        http://www.apache.org/licenses/
+Copyright (c) 2026 ライフワンズソリューションズ株式会社 (LifeOnes Solutions Ltd.)
 
-   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+English translation follows the Japanese text.
 
-   1. Definitions.
+# ドーパミン（meetshorts）利用規約
 
-      "License" shall mean the terms and conditions for use, reproduction,
-      and distribution as defined by Sections 1 through 9 of this document.
+版 0.1（暫定版）　制定日 2026年12月29日
 
-      "Licensor" shall mean the copyright owner or entity authorized by
-      the copyright owner that is granting the License.
+ライフワンズソリューションズ株式会社（以下「当社」）は、動画作成ソフトウェア「ドーパミン（meetshorts）」（ソースコード、付属の文書と画像を含みます。以下「本ソフト」）の利用条件を、この利用規約（以下「本規約」）で定めます。
 
-      "Legal Entity" shall mean the union of the acting entity and all
-      other entities that control, are controlled by, or are under common
-      control with that entity. For the purposes of this definition,
-      "control" means (i) the power, direct or indirect, to cause the
-      direction or management of such entity, whether by contract or
-      otherwise, or (ii) ownership of fifty percent (50%) or more of the
-      outstanding shares, or (iii) beneficial ownership of such entity.
+**本ソフトは試験的に公開しているもので、本規約も暫定版です。** 機能、提供方法、本規約の内容は、今後変わることがあります。
 
-      "You" (or "Your") shall mean an individual or Legal Entity
-      exercising permissions granted by this License.
+## 第1条 同意
 
-      "Source" form shall mean the preferred form for making modifications,
-      including but not limited to software source code, documentation
-      source, and configuration files.
+1. 本ソフトをダウンロード、インストール、または利用する方（以下「利用者」）は、事前に本規約を読み、同意してください。
+2. 利用者が本ソフトをダウンロード、インストール、または利用したときは、本規約に同意したものとみなします。
+3. 会社などの団体のために利用する場合、同意する方は、その団体を代表して同意する権限を持っていることを保証します。
+4. 本規約に同意しない場合、本ソフトを利用できません。すでに入手した複製は削除してください。
 
-      "Object" form shall mean any form resulting from mechanical
-      transformation or translation of a Source form, including but
-      not limited to compiled object code, generated documentation,
-      and conversions to other media types.
+## 第2条 利用できる範囲
 
-      "Work" shall mean the work of authorship, whether in Source or
-      Object form, made available under the License, as indicated by a
-      copyright notice that is included in or attached to the work
-      (an example is provided in the Appendix below).
+当社は、本規約を守る利用者に、次の行為を無償で許諾します。この許諾は非独占的なものです。
 
-      "Derivative Works" shall mean any work, whether in Source or Object
-      form, that is based on (or derived from) the Work and for which the
-      editorial revisions, annotations, elaborations, or other modifications
-      represent, as a whole, an original work of authorship. For the purposes
-      of this License, Derivative Works shall not include works that remain
-      separable from, or merely link (or bind by name) to the interfaces of,
-      the Work and Derivative Works thereof.
+1. 自社の業務、または個人の目的で、本ソフトを利用すること。営利目的の業務での利用を含みます。
+2. 前号の目的のために、本ソフトを複製し、改変すること。
+3. 第5条の条件に従い、本ソフトを無償で再配布すること。
 
-      "Contribution" shall mean any work of authorship, including
-      the original version of the Work and any modifications or additions
-      to that Work or Derivative Works thereof, that is intentionally
-      submitted to Licensor for inclusion in the Work by the copyright owner
-      or by an individual or Legal Entity authorized to submit on behalf of
-      the copyright owner. For the purposes of this definition, "submitted"
-      means any form of electronic, verbal, or written communication sent
-      to the Licensor or its representatives, including but not limited to
-      communication on electronic mailing lists, source code control systems,
-      and issue tracking systems that are managed by, or on behalf of, the
-      Licensor for the purpose of discussing and improving the Work, but
-      excluding communication that is conspicuously marked or otherwise
-      designated in writing by the copyright owner as "Not a Contribution."
+## 第3条 転売などの禁止
 
-      "Contributor" shall mean Licensor and any individual or Legal Entity
-      on behalf of whom a Contribution has been received by Licensor and
-      subsequently incorporated within the Work.
+利用者は、当社の書面（電子メールを含みます）による事前の許可なく、次の行為をしてはなりません。改変した本ソフトや、本ソフトの一部を使う場合も同じです。
 
-   2. Grant of Copyright License. Subject to the terms and conditions of
-      this License, each Contributor hereby grants to You a perpetual,
-      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
-      copyright license to reproduce, prepare Derivative Works of,
-      publicly display, publicly perform, sublicense, and distribute the
-      Work and such Derivative Works in Source or Object form.
+1. 本ソフトを、第三者に販売、有償で貸与、または有償で再配布すること。
+2. 本ソフトを、ほかの製品やサービスに組み込み、その製品やサービスを有償で提供すること。
+3. 本ソフトの機能を第三者が操作できるようにし、対価を得ること。クラウドサービスとしての提供を含みます。
+4. 第三者のために本ソフトの導入、設定、保守を行い、対価を得ること。
+5. 本規約、著作権の表示、利用規約への同意を確認する機能を、削除または無効にして第三者に渡すこと。
+6. 法令に反する目的、または他人の権利を侵害する目的で利用すること。
 
-   3. Grant of Patent License. Subject to the terms and conditions of
-      this License, each Contributor hereby grants to You a perpetual,
-      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
-      (except as stated in this section) patent license to make, have made,
-      use, offer to sell, sell, import, and otherwise transfer the Work,
-      where such license applies only to those patent claims licensable
-      by such Contributor that are necessarily infringed by their
-      Contribution(s) alone or by combination of their Contribution(s)
-      with the Work to which such Contribution(s) was submitted. If You
-      institute patent litigation against any entity (including a
-      cross-claim or counterclaim in a lawsuit) alleging that the Work
-      or a Contribution incorporated within the Work constitutes direct
-      or contributory patent infringement, then any patent licenses
-      granted to You under this License for that Work shall terminate
-      as of the date such litigation is filed.
+## 第4条 作成した動画
 
-   4. Redistribution. You may reproduce and distribute copies of the
-      Work or Derivative Works thereof in any medium, with or without
-      modifications, and in Source or Object form, provided that You
-      meet the following conditions:
+1. 当社は、利用者が本ソフトで作成した動画について、権利を主張しません。
+2. 作成した動画は、広告などの営利目的にも利用できます。取引先の依頼で動画を作り、有償で納品することは、前条の禁止行為に当たりません。
 
-      (a) You must give any other recipients of the Work or
-          Derivative Works a copy of this License; and
+## 第5条 再配布
 
-      (b) You must cause any modified files to carry prominent notices
-          stating that You changed the files; and
+本ソフトを再配布する場合は、次の条件をすべて守ってください。
 
-      (c) You must retain, in the Source form of any Derivative Works
-          that You distribute, all copyright, patent, trademark, and
-          attribution notices from the Source form of the Work,
-          excluding those notices that do not pertain to any part of
-          the Derivative Works; and
+1. 対価を受け取らないこと。
+2. 本規約と著作権の表示を付け、受け取る方にも本規約が適用されることを伝えること。
+3. 改変した場合は、改変したことを分かるように示すこと。
 
-      (d) If the Work includes a "NOTICE" text file as part of its
-          distribution, then any Derivative Works that You distribute must
-          include a readable copy of the attribution notices contained
-          within such NOTICE file, excluding those notices that do not
-          pertain to any part of the Derivative Works, in at least one
-          of the following places: within a NOTICE text file distributed
-          as part of the Derivative Works; within the Source form or
-          documentation, if provided along with the Derivative Works; or,
-          within a display generated by the Derivative Works, if and
-          wherever such third-party notices normally appear. The contents
-          of the NOTICE file are for informational purposes only and
-          do not modify the License. You may add Your own attribution
-          notices within Derivative Works that You distribute, alongside
-          or as an addendum to the NOTICE text from the Work, provided
-          that such additional attribution notices cannot be construed
-          as modifying the License.
+## 第6条 利用者の責任
 
-      You may add Your own copyright statement to Your modifications and
-      may provide additional or different license terms and conditions
-      for use, reproduction, or distribution of Your modifications, or
-      for any such Derivative Works as a whole, provided Your use,
-      reproduction, and distribution of the Work otherwise complies with
-      the conditions stated in this License.
+1. 会議を録画する前と、動画を共有または公開する前に、映る方と話す方から必要な同意を得てください。
+2. 本ソフトは、画面に映った顧客名、個人情報、パスワードを検出しません。動画を共有または公開する前に、必ず人が最後まで確認してください。
+3. 本ソフトは、利用者の設定に応じて、文字起こしの文章や音声を、利用者が契約する外部サービス（Anthropic、Googleなど）に送ります。各サービスの利用条件の確認と、利用料の支払いは、利用者が行ってください。
+4. BGMなど、利用者が用意した素材の権利は、利用者が確認してください。
 
-   5. Submission of Contributions. Unless You explicitly state otherwise,
-      any Contribution intentionally submitted for inclusion in the Work
-      by You to the Licensor shall be under the terms and conditions of
-      this License, without any additional terms or conditions.
-      Notwithstanding the above, nothing herein shall supersede or modify
-      the terms of any separate license agreement you may have executed
-      with Licensor regarding such Contributions.
+## 第7条 権利
 
-   6. Trademarks. This License does not grant permission to use the trade
-      names, trademarks, service marks, or product names of the Licensor,
-      except as required for reasonable and customary use in describing the
-      origin of the Work and reproducing the content of the NOTICE file.
+1. 本ソフトの著作権は、当社または正当な権利者にあります。本規約で明示したもの以外の権利は許諾しません。
+2. 本ソフトが利用する第三者のソフトウェアには、それぞれのライセンスが適用されます。
+3. 本規約は、当社の名称、ロゴ、商標の利用を許諾するものではありません。
 
-   7. Disclaimer of Warranty. Unless required by applicable law or
-      agreed to in writing, Licensor provides the Work (and each
-      Contributor provides its Contributions) on an "AS IS" BASIS,
-      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
-      implied, including, without limitation, any warranties or conditions
-      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
-      PARTICULAR PURPOSE. You are solely responsible for determining the
-      appropriateness of using or redistributing the Work and assume any
-      risks associated with Your exercise of permissions under this License.
+## 第8条 保証と責任
 
-   8. Limitation of Liability. In no event and under no legal theory,
-      whether in tort (including negligence), contract, or otherwise,
-      unless required by applicable law (such as deliberate and grossly
-      negligent acts) or agreed to in writing, shall any Contributor be
-      liable to You for damages, including any direct, indirect, special,
-      incidental, or consequential damages of any character arising as a
-      result of this License or out of the use or inability to use the
-      Work (including but not limited to damages for loss of goodwill,
-      work stoppage, computer failure or malfunction, or any and all
-      other commercial damages or losses), even if such Contributor
-      has been advised of the possibility of such damages.
+1. 本ソフトは現状のまま提供します。当社は、正確性、完全性、特定の目的への適合性、不具合がないこと、第三者の権利を侵害しないことを保証しません。
+2. 本ソフトは試験提供です。当社は、予告なく機能を変更し、または提供を終了することがあります。サポートや修正を行う義務は負いません。
+3. 当社は、本ソフトの利用または利用できないことで生じた損害について、責任を負いません。ただし、当社に故意または重大な過失がある場合、または法令で責任の免除が認められない場合は、この限りではありません。
 
-   9. Accepting Warranty or Additional Liability. While redistributing
-      the Work or Derivative Works thereof, You may choose to offer,
-      and charge a fee for, acceptance of support, warranty, indemnity,
-      or other liability obligations and/or rights consistent with this
-      License. However, in accepting such obligations, You may act only
-      on Your own behalf and on Your sole responsibility, not on behalf
-      of any other Contributor, and only if You agree to indemnify,
-      defend, and hold each Contributor harmless for any liability
-      incurred by, or claims asserted against, such Contributor by reason
-      of your accepting any such warranty or additional liability.
+## 第9条 違反したとき
 
-   END OF TERMS AND CONDITIONS
+利用者が本規約に違反したときは、本規約による許諾は自動的に終了します。利用者は直ちに本ソフトの利用をやめ、すべての複製を削除してください。
 
-   APPENDIX: How to apply the Apache License to your work.
+## 第10条 本規約の変更
 
-      To apply the Apache License to your work, attach the following
-      boilerplate notice, with the fields enclosed by brackets "[]"
-      replaced with your own identifying information. (Don't include
-      the brackets!)  The text should be enclosed in the appropriate
-      comment syntax for the file format. We also recommend that a
-      file or class name and description of purpose be included on the
-      same "printed page" as the copyright notice for easier
-      identification within third-party archives.
+1. 本規約は暫定版です。当社は、本ソフトの新しい版を公開するときに、正式版の制定を含め、本規約を変更することがあります。
+2. 変更後の規約は、その規約を付けた版の本ソフトに適用します。利用者には、その版を使い始めるときに改めて同意を求めます。
 
-   Copyright [yyyy] [name of copyright owner]
+## 第11条 以前に公開した版
 
-   Licensed under the Apache License, Version 2.0 (the "License");
-   you may not use this file except in compliance with the License.
-   You may obtain a copy of the License at
+2026年12月28日にApache License 2.0で公開した版（コミット c63ff05）をすでに入手した方が、その版について持つ権利は、本規約によって変わりません。
 
-       http://www.apache.org/licenses/LICENSE-2.0
+## 第12条 準拠法と裁判所
 
-   Unless required by applicable law or agreed to in writing, software
-   distributed under the License is distributed on an "AS IS" BASIS,
-   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-   See the License for the specific language governing permissions and
-   limitations under the License.
+1. 本規約には日本法を適用します。
+2. 本ソフトまたは本規約に関する紛争は、東京地方裁判所を第一審の専属的合意管轄裁判所とします。
+
+## 第13条 言語
+
+本規約は日本語を正文とします。ほかの言語の訳文と内容が異なる場合は、日本語を優先します。
+
+## お問い合わせ
+
+ライフワンズソリューションズ株式会社　info@lifeones-sol.jp　https://lifeones-sol.com/dopamine/
+
+---
+
+# Dopamine (meetshorts) Terms of Use
+
+Version 0.1 (provisional), effective December 29, 2026
+
+These Terms of Use ("Terms") are set by LifeOnes Solutions Ltd. (ライフワンズソリューションズ株式会社, "we" or "us") for the video creation software Dopamine (meetshorts), including its source code, documents and images (the "Software"). This is a translation. The Japanese text prevails.
+
+**The Software is a trial release, and these Terms are provisional.** Features, how the Software is provided and these Terms may change.
+
+## Article 1. Agreement
+
+1. Anyone who downloads, installs or uses the Software ("you") must read and agree to these Terms first.
+2. By downloading, installing or using the Software, you are deemed to agree to these Terms.
+3. If you use the Software for a company or other organization, you warrant that you have authority to agree on its behalf.
+4. If you do not agree, you may not use the Software and must delete any copies you have.
+
+## Article 2. What you may do
+
+If you follow these Terms, we grant you a non-exclusive permission, free of charge, to:
+
+1. Use the Software for your own organization's work or for personal purposes, including work done for profit.
+2. Copy and modify the Software for those purposes.
+3. Redistribute the Software free of charge under the conditions in Article 5.
+
+## Article 3. No resale
+
+Without our prior permission in writing (including email), you must not do any of the following. This also applies to modified versions and to parts of the Software.
+
+1. Sell the Software, rent it out for a fee, or redistribute it for a fee.
+2. Build the Software into another product or service that is provided for a fee.
+3. Let third parties operate the Software's functions in return for payment, including as a cloud service.
+4. Install, set up or maintain the Software for third parties in return for payment.
+5. Pass the Software to third parties with these Terms, the copyright notices or the function that asks users to agree to these Terms removed or disabled.
+6. Use the Software for illegal purposes or to infringe the rights of others.
+
+## Article 4. Videos you make
+
+1. We claim no rights in the videos you make with the Software.
+2. You may use those videos commercially, including in advertising. Making a video at a client's request and delivering it for a fee is not prohibited by Article 3.
+
+## Article 5. Redistribution
+
+If you redistribute the Software, you must:
+
+1. Receive no payment for it.
+2. Include these Terms and the copyright notices, and tell recipients that these Terms apply to them.
+3. Clearly state that you changed it, if you did.
+
+## Article 6. Your responsibilities
+
+1. Get the necessary consent from the people seen and heard before you record a meeting and before you share or publish a video.
+2. The Software does not detect client names, personal data or passwords shown on screen. A person must check every video to the end before it is shared or published.
+3. Depending on your settings, the Software sends transcripts and audio to outside services you have contracts with, such as Anthropic and Google. You are responsible for checking their terms and paying their fees.
+4. You are responsible for the rights to music and other materials you supply.
+
+## Article 7. Rights
+
+1. Copyright in the Software belongs to us or to its rightful owners. No rights are granted other than those stated in these Terms.
+2. Third-party software used by the Software is subject to its own licenses.
+3. These Terms do not grant permission to use our names, logos or trademarks.
+
+## Article 8. Warranty and liability
+
+1. The Software is provided as is. We do not warrant that it is accurate, complete, fit for a particular purpose, free of defects or free of infringement.
+2. The Software is a trial release. We may change its features or stop providing it without notice. We have no duty to provide support or fixes.
+3. We are not liable for damage arising from the use of, or inability to use, the Software. This does not apply where we acted with intent or gross negligence, or where the law does not allow liability to be excluded.
+
+## Article 9. Breach
+
+If you breach these Terms, the permission granted by them ends automatically. You must stop using the Software at once and delete all copies.
+
+## Article 10. Changes to these Terms
+
+1. These Terms are provisional. We may change them, or replace them with a final version, when we release a new version of the Software.
+2. The changed Terms apply to the version of the Software they come with. You will be asked to agree again when you start using that version.
+
+## Article 11. Earlier release
+
+These Terms do not change the rights of anyone who already obtained the version released on December 28, 2026 under the Apache License 2.0 (commit c63ff05), with respect to that version.
+
+## Article 12. Governing law and court
+
+1. These Terms are governed by the laws of Japan.
+2. The Tokyo District Court has exclusive jurisdiction in the first instance over disputes about the Software or these Terms.
+
+## Article 13. Language
+
+The Japanese text is the official version. If a translation differs, the Japanese text prevails.
+
+## Contact
+
+LifeOnes Solutions Ltd., info@lifeones-sol.jp, https://lifeones-sol.com/dopamine/en/

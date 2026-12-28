@@ -2,6 +2,8 @@
 
 [日本語](README.md) | [Full guide](https://lifeones-sol.com/dopamine/en/)
 
+> **Read the [Terms of Use](LICENSE) before you download.** You can use and modify the tool for your own work free of charge. You may not resell it or provide it for a fee. This is a trial release with provisional Terms, and both may change. By downloading, installing or using it, you agree to the Terms.
+
 Turn meeting recordings (Google Meet or any MP4) into vertical short videos (1080×1920) with captions and background music. It runs on your own Mac.
 
 **Built for Japanese meetings.** Captions, filler-word removal and the admin screen are all in Japanese.
@@ -42,6 +44,12 @@ echo 'export MEETSHORTS_CONFIG=~/meetshorts-config/config.yaml' >> ~/.zshrc
 source ~/.zshrc
 ```
 
+Record your agreement to the Terms of Use. Type `yes` if you agree. Other commands do not run until you do.
+
+```sh
+meetshorts terms --lang en
+```
+
 Put your [Claude Console](https://platform.claude.com/) API key in `~/meetshorts-config/.env`.
 
 To try it with a local file and no Google Cloud account, set `transcribe.engine` to `whisper` in `config.yaml`, then run:
@@ -69,6 +77,11 @@ pip install -e '.[dev]'
 pytest -q
 ```
 
-## License
+## Terms of Use (license)
 
-[Apache License 2.0](LICENSE)
+The [Dopamine (meetshorts) Terms of Use](LICENSE) apply. The Japanese text prevails.
+
+- **Allowed:** use for your own work, including for profit; modification for your own use; commercial use of the videos you make; free redistribution with the Terms attached.
+- **Not allowed without permission:** selling, renting or redistributing the tool for a fee; building it into a paid product or service; offering it as a paid cloud service; paid installation or maintenance for others.
+
+The source code is public, but the resale restriction means this is not open source as commonly defined.

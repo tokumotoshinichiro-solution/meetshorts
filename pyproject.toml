@@ -4,11 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "meetshorts"
-version = "0.1.0"
+version = "0.2.0"
 description = "会議録画から、日本語テロップとBGM付きの縦型ショート動画の候補を作るツール"
 readme = "README.md"
 requires-python = ">=3.10"
-license = "Apache-2.0"
+license = "LicenseRef-Meetshorts-Terms-0.1"
 license-files = ["LICENSE"]
 dependencies = [
   "pyyaml>=6",
@@ -38,4 +38,4 @@ meetshorts = "meetshorts.cli:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-meetshorts = ["ui_static/*"]
+meetshorts = ["ui_static/*", "terms/*.md"]

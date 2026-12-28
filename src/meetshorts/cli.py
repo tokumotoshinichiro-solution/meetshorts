@@ -9,6 +9,7 @@
   meetshorts upload <作業フォルダ>       候補動画と review.html をマイドライブに置く
   meetshorts points <DriveのID|MP4|作業フォルダ>  ポイント候補（8〜12個）を出す（動画にはしない）
   meetshorts ui                         管理画面を開く（http://127.0.0.1:8766、この Mac の中だけ）
+  meetshorts terms                      利用規約を読み、同意する（初回のみ）
 """
 from __future__ import annotations
 
@@ -202,6 +203,20 @@ def cmd_ui(cfg, args):
     serve(cfg, port=args.port)
 
 
+def cmd_terms(args):
+    from . import terms
+
+    if args.accept:
+        terms.accept()
+        print(f"利用規約（版 {terms.TERMS_VERSION}）への同意を記録しました。")
+        return
+    print(terms.text(args.lang))
+    if terms.is_accepted():
+        print(f"版 {terms.TERMS_VERSION} に同意済みです。")
+    elif sys.stdin.isatty():
+        terms.require_acceptance()
+
+
 def _set_status(cfg, args, status):
     from .review import write_review
 
@@ -260,7 +275,16 @@ def main(argv=None):
     p.add_argument("--render", action="store_true", help="付け直したあと書き出し直す")
     p = sub.add_parser("ui", help="管理画面を開く（この Mac の中だけ）")
     p.add_argument("--port", type=int, default=None)
+    p = sub.add_parser("terms", help="利用規約を読み、同意する")
+    p.add_argument("--accept", action="store_true", help="利用規約に同意したことを記録する")
+    p.add_argument("--lang", choices=["ja", "en"], default="ja", help="表示する言語")
     args = ap.parse_args(argv)
+
+    if args.cmd == "terms":
+        return cmd_terms(args)
+    from .terms import require_acceptance
+
+    require_acceptance()
 
     from .media import require_ffmpeg
 

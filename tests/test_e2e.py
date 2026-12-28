@@ -60,7 +60,9 @@ def make_fixture(tmp: Path) -> Path:
     return video
 
 
-def test_process_and_render(tmp_path):
+def test_process_and_render(tmp_path, monkeypatch):
+    monkeypatch.setattr("meetshorts.terms.record_path", lambda: tmp_path / "terms.json")
+    main(["terms", "--accept"])
     video = make_fixture(tmp_path)
     cfg = str(tmp_path / "config.yaml")
     main(["--config", cfg, "process", str(video)])
