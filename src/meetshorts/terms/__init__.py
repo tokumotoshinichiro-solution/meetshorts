@@ -11,7 +11,7 @@ from datetime import datetime
 from pathlib import Path
 
 TERMS_VERSION = "0.1"
-TERMS_URL = "https://lifeones-sol.com/dopamine/terms/"
+TERMS_URL = "https://lifeones-sol.com/dopamine/terms-of-use/"
 
 SUMMARY = f"""ドーパミン（meetshorts）利用規約 版 {TERMS_VERSION}（暫定版）
 
