@@ -5,69 +5,89 @@
   "key": "dopamine",
   "slug": "dopamine",
   "parent": null,
-  "title": "会議の録画を、見たくなる縦型ショート動画に。｜ドーパミン",
-  "excerpt": "「ドーパミン」は、Google Meetなどの会議録画から見どころを選び、テロップとBGM付きの縦型ショート動画を作るオープンソースのツールです。お使いのMacと、自社のアカウントで動きます。",
+  "title": "会議録画からショート動画をAIで自動生成｜Mac用無料ツール「ドーパミン」",
+  "excerpt": "Google Meet、Zoom、Teamsの会議録画（MP4）からAIが見どころを選び、字幕（テロップ）とBGM付きの縦型ショート動画を作るMac用の無料ツールです。ソースコードを公開。できること、費用、始め方を説明します。",
   "order": 0
  },
  {
-  "file": "ja_2_safety.html",
+  "file": "ja_2_editing.html",
+  "lang": "ja",
+  "key": "editing",
+  "slug": "meeting-recording-editing",
+  "parent": "ja",
+  "title": "Zoom・Google Meet・Teamsの会議録画をAIで自動編集する方法",
+  "excerpt": "Zoom、Google Meet、Teamsの会議録画の保存場所と、AIで見どころを選び、不要な間をカットして短い動画にする手順です。手作業の編集との違い、準備、費用、共有前の注意点もまとめました。",
+  "order": 1
+ },
+ {
+  "file": "ja_3_clips.html",
+  "lang": "ja",
+  "key": "clips",
+  "slug": "ai-clips",
+  "parent": "ja",
+  "title": "AIで切り抜き動画を自動生成｜字幕・テロップ・ジャンプカットの仕組み",
+  "excerpt": "長い動画からAIが見どころを選び、日本語の字幕（テロップ）、ジャンプカット、BGMを付けて縦型の切り抜き動画を作る仕組みを、実際の画面で説明します。無料で使える範囲と、人の確認が必要な点も紹介します。",
+  "order": 2
+ },
+ {
+  "file": "ja_4_safety.html",
   "lang": "ja",
   "key": "safety",
   "slug": "safety",
   "parent": "ja",
-  "title": "安全に使うために｜ドーパミン",
-  "excerpt": "会議の録画には、社外に出せない情報が含まれます。データがどこに送られるかと、公開前に人が確かめることをまとめました。",
-  "order": 1
+  "title": "会議録画をAIで編集する前に｜データの送り先と機密情報の注意点",
+  "excerpt": "会議録画をAIで文字起こし、編集するときに、音声や文章がどこへ送られるか、保存期間、AIの学習への利用、必要な権限をまとめました。社内共有や社外公開の前に確認する項目も紹介します。",
+  "order": 3
  },
  {
-  "file": "ja_3_install.html",
+  "file": "ja_5_install.html",
   "lang": "ja",
   "key": "install",
   "slug": "install",
   "parent": "ja",
-  "title": "インストール｜ドーパミン",
-  "excerpt": "Macに必要なソフトを入れ、ツールを動かせる状態にします。所要時間は15〜30分です。ターミナルに、上から順にコピーして貼り付けていけば進められます。",
-  "order": 2
+  "title": "会議動画の自動編集ツールをMacにインストールする手順｜ドーパミン",
+  "excerpt": "会議録画からショート動画を作る無料ツール「ドーパミン」をMacに入れる手順です。ターミナルの開き方、Homebrew、字幕に対応したffmpeg-full、Pythonの準備から、更新と削除まで順に説明します。",
+  "order": 4
  },
  {
-  "file": "ja_4_setup.html",
+  "file": "ja_6_setup.html",
   "lang": "ja",
   "key": "setup",
   "slug": "setup",
   "parent": "ja",
-  "title": "初期設定｜ドーパミン",
-  "excerpt": "AIと文字起こしを使えるようにします。まず1本試すだけなら、Google Cloudの設定は要りません。",
-  "order": 3
+  "title": "MacのWhisperで文字起こし、Claudeで編集する初期設定｜ドーパミン",
+  "excerpt": "会議録画の文字起こしと編集の初期設定です。Macの中で無料で動くWhisperを使う方法と、GoogleドライブのMeet録画をChirp 3で文字起こしする方法を、設定例つきで説明します。",
+  "order": 5
  },
  {
-  "file": "ja_5_usage.html",
+  "file": "ja_7_usage.html",
   "lang": "ja",
   "key": "usage",
   "slug": "usage",
   "parent": "ja",
-  "title": "使い方｜ドーパミン",
-  "excerpt": "ふだんの操作は、ブラウザの管理画面で行います。録画を選び、候補を確かめ、動画にして、公開前チェックをする。この4つの流れです。",
-  "order": 4
+  "title": "会議録画から切り抜き動画を作る手順｜ドーパミンの使い方",
+  "excerpt": "会議録画を取り込み、AIが選んだ見どころを確かめ、字幕とBGM付きの切り抜き動画にする手順を、実際の画面で説明します。公開前のチェック項目とキー操作も載せています。",
+  "order": 6
  },
  {
-  "file": "ja_6_settings.html",
+  "file": "ja_8_settings.html",
   "lang": "ja",
   "key": "settings",
   "slug": "settings",
   "parent": "ja",
-  "title": "設定とコマンド｜ドーパミン",
-  "excerpt": "動画の長さ、見た目、BGM、機密の確認を自社に合わせて変えられます。初めは標準のままで問題ありません。",
-  "order": 5
+  "title": "Claudeを使った動画編集の自動化｜ドーパミンの設定とコマンド一覧",
+  "excerpt": "カットの強さ、動画の長さ、テロップ、BGM、顧客名の確認など、ドーパミンの設定とコマンドの一覧です。未処理の会議録画をまとめて動画にするコマンドも紹介します。",
+  "order": 7
  },
  {
-  "file": "ja_7_faq.html",
+  "file": "ja_9_faq.html",
   "lang": "ja",
   "key": "faq",
   "slug": "faq",
   "parent": "ja",
-  "title": "困ったとき｜ドーパミン",
-  "excerpt": "画面に出たメッセージから、原因と直し方を探せます。",
-  "order": 6
+  "title": "会議動画の自動編集で困ったとき｜エラーの直し方とよくある質問",
+  "excerpt": "ffmpegやWhisper、Google、Claudeのエラーの直し方を、表示されたメッセージごとにまとめました。字幕の文字化け、BGMの音量、録画が見つからないときの対処も説明します。",
+  "order": 8
  },
  {
   "file": "en_1_dopamine.html",
@@ -75,68 +95,88 @@
   "key": "dopamine",
   "slug": "en",
   "parent": "ja",
-  "title": "Turn meeting recordings into short videos people will watch.｜Dopamine",
-  "excerpt": "Dopamine is an open-source tool that finds the highlights in your meeting recordings and makes vertical short videos with captions and music. It runs on your Mac, with your own accounts.",
+  "title": "Turn Meeting Recordings into Shorts with AI | Free Mac Tool",
+  "excerpt": "A free Mac tool that uses AI to find highlights in Japanese Google Meet, Zoom and Teams recordings, then makes vertical short videos with captions and music. Source code is public.",
   "order": 0
  },
  {
-  "file": "en_2_safety.html",
+  "file": "en_2_editing.html",
+  "lang": "en",
+  "key": "editing",
+  "slug": "meeting-recording-editing",
+  "parent": "en",
+  "title": "How to Edit Zoom, Google Meet and Teams Recordings with AI",
+  "excerpt": "Where Zoom, Google Meet and Teams save recordings, and how to use AI to find highlights, cut pauses and turn a long meeting into short videos. Covers setup, cost and checks before sharing.",
+  "order": 1
+ },
+ {
+  "file": "en_3_clips.html",
+  "lang": "en",
+  "key": "clips",
+  "slug": "ai-clips",
+  "parent": "en",
+  "title": "How AI Makes Short Clips: Highlights, Captions and Jump Cuts",
+  "excerpt": "See how Dopamine picks highlights from a long recording, removes pauses with jump cuts, and adds captions and music to make vertical clips. Includes what is free and what a person must check.",
+  "order": 2
+ },
+ {
+  "file": "en_4_safety.html",
   "lang": "en",
   "key": "safety",
   "slug": "safety",
   "parent": "en",
-  "title": "Using it safely｜Dopamine",
-  "excerpt": "Meeting recordings contain information that should not leave your company. This page explains where your data goes and what a person needs to check before sharing.",
-  "order": 1
+  "title": "Is It Safe to Edit Meeting Recordings with AI? Data and Privacy",
+  "excerpt": "Where audio and transcripts go when you edit meeting recordings with Dopamine, how long providers keep them, what permissions the tool needs, and what to check before sharing.",
+  "order": 3
  },
  {
-  "file": "en_3_install.html",
+  "file": "en_5_install.html",
   "lang": "en",
   "key": "install",
   "slug": "install",
   "parent": "en",
-  "title": "Install｜Dopamine",
-  "excerpt": "Install the software your Mac needs and get the tool running. It takes 15 to 30 minutes. Copy each block into Terminal, from top to bottom.",
-  "order": 2
+  "title": "Install Dopamine on Mac | AI Meeting Video Editor",
+  "excerpt": "Step-by-step installation of Dopamine on a Mac: Terminal basics, Homebrew, ffmpeg-full with caption support, Python, updates and uninstalling.",
+  "order": 4
  },
  {
-  "file": "en_4_setup.html",
+  "file": "en_6_setup.html",
   "lang": "en",
   "key": "setup",
   "slug": "setup",
   "parent": "en",
-  "title": "Setup｜Dopamine",
-  "excerpt": "Connect the AI and transcription services. You do not need Google Cloud if you just want to try one video.",
-  "order": 3
+  "title": "Set Up Whisper and Claude on Mac for Meeting Videos | Dopamine",
+  "excerpt": "Set up transcription and editing for meeting recordings. Use Whisper locally for free, or connect Google Drive and Chirp 3. Includes example settings.",
+  "order": 5
  },
  {
-  "file": "en_5_usage.html",
+  "file": "en_7_usage.html",
   "lang": "en",
   "key": "usage",
   "slug": "usage",
   "parent": "en",
-  "title": "How to use｜Dopamine",
-  "excerpt": "Day-to-day work happens in an admin screen in your browser. Pick a recording, review the highlights, make the video, and complete the checklist.",
-  "order": 4
+  "title": "How to Make Short Clips from Meeting Recordings | Dopamine",
+  "excerpt": "Import a meeting recording, review the highlights AI suggests, and make a vertical clip with captions and music. Includes screenshots and a pre-release checklist.",
+  "order": 6
  },
  {
-  "file": "en_6_settings.html",
+  "file": "en_8_settings.html",
   "lang": "en",
   "key": "settings",
   "slug": "settings",
   "parent": "en",
-  "title": "Settings and commands｜Dopamine",
-  "excerpt": "Adjust video length, look, music and review rules to suit your company. The defaults are fine to begin with.",
-  "order": 5
+  "title": "Automate Video Editing with Claude | Dopamine Settings and Commands",
+  "excerpt": "All the main Dopamine settings and commands: cut strength, video length, captions, music, client name checks and batch processing.",
+  "order": 7
  },
  {
-  "file": "en_7_faq.html",
+  "file": "en_9_faq.html",
   "lang": "en",
   "key": "faq",
   "slug": "faq",
   "parent": "en",
-  "title": "Troubleshooting｜Dopamine",
-  "excerpt": "Find the cause and fix from the message you see.",
-  "order": 6
+  "title": "Dopamine Troubleshooting | ffmpeg, Whisper and API Errors",
+  "excerpt": "Fixes for ffmpeg, Whisper, Google and Claude errors, listed by message, plus help with captions, music volume and missing recordings.",
+  "order": 8
  }
 ]
