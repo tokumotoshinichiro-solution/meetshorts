@@ -1,0 +1,78 @@
+# meetshorts の設定例。コピーして config.yaml として使う（config.yaml はリポジトリに入れない）。
+# パスはこのファイルからの相対パスで書ける。
+
+workdir: ./work
+
+google:
+  # Google Cloud で作った OAuth クライアント（種類: デスクトップアプリ）の JSON
+  oauth_client_file: client_secret.json
+  token_file: token.json
+  recording_query: "mimeType='video/mp4' and name contains 'Recording' and trashed=false"
+  # 名前にこれらを含む録画は一覧と一括処理から外す（社外の打ち合わせ、面談など）
+  exclude_name_keywords: []
+
+transcribe:
+  engine: chirp3          # chirp3（Google Cloud）| whisper（手元のPCだけで処理）| import（transcript.json を自分で置く）
+  language: ja-JP
+  chirp3:
+    project_id: your-gcp-project
+    region: us            # Chirp 3 が使える地域（us / eu など）
+    gcs_bucket: your-bucket-for-audio   # 音声を一時的に置くバケット。処理後に削除する
+    chunk_minutes: 15
+    diarization: true
+  whisper:
+    model: large-v3
+    device: auto
+    compute_type: auto
+
+# 誤変換の直しと認識ヒント。1行1件、「誤<TAB>正」または「正しい表記」だけ
+dictionary_file: dictionary.tsv
+
+llm:
+  provider: anthropic     # anthropic（ANTHROPIC_API_KEY）| vertex（Google Cloud の Vertex AI）| none（LLMなし、動作確認用）
+  model: claude-opus-5-5
+  effort: high
+  vertex_project_id: ""
+  vertex_region: global
+
+highlights:
+  count: 4                # process で自動に書き出す本数
+  points_count: 10        # 管理画面で選ぶ候補の数
+  min_seconds: 30
+  max_seconds: 60
+
+sensitive:
+  terms: []               # 顧客名など、出てきたら必ず確認に回す語
+  internal_names: []      # 社内メンバーの名前。名前が出ただけでは「要確認」にしない（顧客の人名は入れない）
+
+render:
+  layout: screen          # screen: 画面共有を中央に置く | center: 中央を縦に切り抜く
+  font_name: Hiragino Sans
+  fonts_dir: ""           # 好きなフォントファイルを置いたフォルダ（任意）
+  title_band_color: "#111111"
+  title_text_color: "#FFFFFF"
+  caption_text_color: "#FFFFFF"
+  caption_outline_color: "#000000"
+  emphasis_color: "#FFD400"
+  style: tempo            # tempo（短い大きなテロップと寄り引き）| standard（落ち着いた表示）
+  meeting_label:
+    enabled: true         # 動画の上部に会議名と録画日時を出す。社外に出すときは false を検討
+  jumpcut:
+    enabled: true
+    mode: aggressive      # aggressive（徹底カット）| standard（言いよどみと長い間だけ）
+    target_min: 15        # 徹底カットの仕上がりの目安（秒）
+    target_max: 30
+  logo_file: ""
+  crf: 20
+  preset: medium
+
+bgm:
+  dir: ""                 # この下に moving / reflective / passion / warm のフォルダを作り、利用条件を確かめた音源を置く
+  volume_db: -14
+  duck: true              # 話している間はBGMを下げる
+
+# 徹底カットのあと、Claude に編集案を見直させる。false にすると利用料を抑えられる
+self_review:
+  enabled: true
+
+loudness_lufs: -14

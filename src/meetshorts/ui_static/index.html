@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>meetshorts 管理画面</title>
+<link rel="stylesheet" href="/static/app.css">
+</head><body>
+<nav id="side">
+  <div class="brand">meetshorts 管理画面</div>
+  <a href="#/" data-nav="list">① 録画一覧</a>
+  <a href="#/clips" data-nav="clips">② 作成した動画</a>
+  <a href="#/excluded" data-nav="excluded">③ 除外済み</a>
+  <a href="#/settings" data-nav="settings">④ 設定</a>
+  <div class="local">この Mac の中だけで動いています（外部には公開していません）</div>
+</nav>
+<main id="view">読み込み中...</main>
+<footer id="queue"><div id="qline">処理キュー：なし</div><div id="qlist" hidden></div></footer>
+<div id="toast" hidden></div>
+<script src="/static/app.js"></script>
+</body></html>

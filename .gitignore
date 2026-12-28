@@ -1,0 +1,29 @@
+# secrets and per-company settings
+.env
+.env.*
+!.env.example
+*.json.token
+token.json
+client_secret*.json
+config.yaml
+dictionary.tsv
+
+# recordings, transcripts, videos and music
+work/
+exports/
+bgm/
+*.mp4
+*.mov
+*.m4a
+*.mp3
+*.wav
+
+# build and editor files
+__pycache__/
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.DS_Store
+*.bak*
