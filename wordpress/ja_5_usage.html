@@ -1,0 +1,73 @@
+<!-- wp:html -->
+<style>body:has(.dmw) .article-header,body:has(.dmw) .breadcrumb,body:has(.dmw) .c-breadcrumb,body:has(.dmw) .mb-horizontal-nav{display:none!important}
+body:has(.dmw) .article{background:none;padding:0;margin:0;box-shadow:none;border:0}
+body:has(.dmw) .article-body{padding:0;margin:0}
+body:has(.dmw) .l-contents,body:has(.dmw) .l-content{padding-top:0;margin-top:0}
+body:has(.dmw) #wrapper{overflow-x:clip}
+body:has(.dmw) .grecaptcha-badge{visibility:hidden!important}
+.dmw{width:100vw;max-width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);position:relative}
+.dmw{--ink:#11161a;--gold:#b8955a;--gold-d:#80622d;--soft:#f1f3f7;--line:#d9dde3;color:var(--ink);background:#fff;font:16px/1.8 -apple-system,"Helvetica Neue","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;overflow-wrap:break-word}
+.dmw *{box-sizing:border-box;min-width:0}
+.dmw .dm-head{background:var(--ink);color:#fff;padding:clamp(32px,5vw,64px) max(4vw,16px)}
+.dmw .dm-hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;padding-bottom:0;overflow:hidden}
+.dmw .dm-heroimg{display:block;width:min(100%,330px);height:clamp(300px,40vw,470px);object-fit:cover;object-position:top;justify-self:center;border:6px solid #2b333a;border-bottom:0;border-radius:26px 26px 0 0;align-self:end;margin:0}
+.dmw .dm-name{color:#d9b97d;font-weight:700;margin:0 0 10px}
+.dmw h1{color:#fff;font-size:clamp(28px,4.4vw,46px);line-height:1.3;font-weight:700;margin:0 0 16px;padding:0;border:0;background:none;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+.dmw .dm-lead{color:#d5dbe0;font-size:17px;max-width:44em;margin:0}
+.dmw .dm-btns{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 clamp(28px,4vw,52px)}
+.dmw .dm-btn{background:var(--gold);color:var(--ink);font-weight:700;padding:13px 26px;text-decoration:none;border:1px solid var(--gold)}
+.dmw .dm-ghost{background:transparent;color:#fff;border-color:#8d979f}
+.dmw .dm-nav{display:flex;overflow-x:auto;border-bottom:1px solid var(--line);background:#fff;padding:0 max(4vw,8px)}
+.dmw .dm-nav a{flex:none;padding:14px 14px 11px;color:#3d474f;text-decoration:none;font-size:15px;border-bottom:3px solid transparent}
+.dmw .dm-nav a[aria-current]{color:var(--ink);font-weight:700;border-color:var(--gold)}
+.dmw .dm-body{max-width:1180px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px;display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+.dmw .dm-body:has(.dm-toc){grid-template-columns:220px minmax(0,1fr);gap:48px}
+.dmw .dm-toc{align-self:start;position:sticky;top:90px;font-size:14px;line-height:1.6}
+.dmw .dm-toc ul{list-style:none;margin:8px 0 0;padding:0}.dmw .dm-toc li{margin:0;padding:0}
+.dmw .dm-toc a{display:block;padding:6px 0;color:#3d474f;text-decoration:none}.dmw .dm-toc a:hover{text-decoration:underline}
+.dmw .dm-main h2{font-size:clamp(22px,2.6vw,28px);line-height:1.45;font-weight:700;color:var(--ink);background:none;border:0;padding:0;margin:56px 0 16px;scroll-margin-top:90px}
+.dmw .dm-main>h2:first-child{margin-top:0}
+.dmw .dm-main h3{font-size:18px;line-height:1.5;font-weight:700;color:var(--ink);background:none;border:0;padding:0;margin:28px 0 8px}
+.dmw .dm-main p{margin:0 0 14px;max-width:46em}.dmw .dm-main ul{margin:0 0 18px;padding-left:1.3em;list-style:disc}.dmw .dm-main ul li{margin:5px 0;padding:0}
+.dmw .dm-main a,.dmw .dm-cta a{color:var(--gold-d);text-decoration:underline}
+.dmw code{font:.92em ui-monospace,Menlo,monospace;background:var(--soft);color:var(--ink);padding:2px 5px;border:0;border-radius:3px;overflow-wrap:anywhere}
+.dmw kbd{font:13px ui-monospace,Menlo,monospace;border:1px solid #aab2ba;border-bottom-width:2px;border-radius:4px;padding:1px 6px;background:#fff;color:var(--ink)}
+.dmw .dm-code{position:relative;margin:10px 0 16px;background:var(--ink);border-radius:4px}
+.dmw .dm-code pre{margin:0;padding:44px 16px 16px;background:none;border:0;color:#eef2f5;font:14px/1.7 ui-monospace,Menlo,monospace;overflow-x:auto;white-space:pre}
+.dmw .dm-code button{position:absolute;top:6px;right:8px;min-height:32px;padding:4px 12px;border:1px solid #5a656e;background:#232b31;color:#fff;border-radius:3px;font-size:13px;cursor:pointer}
+.dmw button:focus-visible,.dmw a:focus-visible,.dmw summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.dmw .dm-table{overflow-x:auto;margin:14px 0 24px}
+.dmw table{width:100%;border-collapse:collapse;border:0;font-size:15px;line-height:1.65;margin:0}
+.dmw th{background:var(--soft);color:var(--ink);text-align:left;font-weight:700;padding:10px 12px;border:0;border-bottom:2px solid var(--ink)}
+.dmw td{background:#fff;padding:11px 12px;border:0;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}.dmw td:first-child{font-weight:700;width:28%}
+.dmw figure{margin:22px 0 28px}.dmw figure img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.dmw figcaption,.dmw .dm-small{font-size:14px;color:#525d66;line-height:1.6;margin-top:8px}
+.dmw .dm-note{padding:16px 20px;margin:16px 0 20px;background:var(--soft)}.dmw .dm-note>strong{display:block;margin-bottom:4px}.dmw .dm-note p:last-child{margin:0}
+.dmw .dm-warn{background:#fdf1e3}.dmw .dm-ok{background:#eef5ee}
+.dmw ol.dm-steps{counter-reset:s;list-style:none;margin:16px 0 28px;padding:0}
+.dmw .dm-steps>li{counter-increment:s;position:relative;padding:0 0 22px 54px;margin:0}
+.dmw .dm-steps>li:before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;font-weight:700;display:grid;place-items:center;line-height:1}
+.dmw .dm-steps>li:not(:last-child):after{content:"";position:absolute;left:17px;top:42px;bottom:6px;width:2px;background:var(--line)}
+.dmw .dm-steps>li>h3{margin:0 0 8px;padding-top:4px}
+.dmw ol.dm-flow{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin:26px 0 12px;padding:0;counter-reset:f}
+.dmw .dm-flow li{counter-increment:f;background:var(--soft);padding:18px 16px;margin:0 6px 0 0;font-size:14px;line-height:1.65}
+.dmw .dm-flow li:before{content:counter(f);display:block;color:var(--gold-d);font-size:26px;font-weight:700;line-height:1.2}
+.dmw .dm-flow b{display:block;font-size:16px;margin-bottom:4px}
+.dmw .dm-two{display:grid;grid-template-columns:1fr 1fr;gap:32px}.dmw .dm-two h3{margin-top:0}
+.dmw .dm-main ul.dm-index{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.dmw .dm-index a{display:block;height:100%;padding:16px 18px;border:1px solid var(--line);text-decoration:none;color:var(--ink)}.dmw .dm-index a:hover{border-color:var(--gold)}.dmw .dm-index b{display:block}.dmw .dm-index span{font-size:14px;color:#525d66}
+.dmw details{border-bottom:1px solid var(--line)}.dmw summary{padding:14px 0;font-weight:700;cursor:pointer}
+.dmw .dm-pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:48px;padding-top:20px;border-top:1px solid var(--line)}
+.dmw .dm-cta{background:var(--soft);padding:clamp(28px,4vw,48px) max(4vw,16px);text-align:center}.dmw .dm-cta h2{font-size:24px;margin:0 0 8px;padding:0;border:0;background:none;color:var(--ink)}.dmw .dm-cta p{margin:0 0 10px}
+@media(max-width:860px){.dmw .dm-body:has(.dm-toc){grid-template-columns:minmax(0,1fr);gap:28px}.dmw .dm-toc{position:static;background:var(--soft);padding:16px 18px}.dmw ol.dm-flow{grid-template-columns:1fr}.dmw .dm-flow li{margin:0 0 6px;padding:12px 16px 12px 54px;position:relative}.dmw .dm-flow li:before{position:absolute;left:18px;top:10px}.dmw .dm-main ul.dm-index{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.dmw .dm-hero{grid-template-columns:minmax(0,1fr)}.dmw .dm-btns{margin-bottom:4px}.dmw .dm-heroimg{height:300px;width:240px}.dmw .dm-two,.dmw .dm-main ul.dm-index{grid-template-columns:minmax(0,1fr)}.dmw thead{display:none}.dmw tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}.dmw td,.dmw td:first-child{display:block;width:auto;border:0;padding:3px 0}.dmw td+td:before{content:attr(data-l) "：";color:#525d66;font-size:13px}.dmw .dm-steps>li{padding-left:0}.dmw .dm-steps>li>h3{padding:4px 0 0 48px;min-height:38px}.dmw .dm-steps>li:not(:last-child):after{display:none}}
+.dmw .dm-lang{float:right;color:#fff;border:1px solid #8d979f;padding:4px 12px;font-size:14px;line-height:1.5;text-decoration:none}
+.dmw .dm-main ul.dm-entry{list-style:none;padding:0;margin:0 0 40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.dmw .dm-main ul.dm-entry li{margin:0}
+.dmw .dm-entry a{display:block;height:100%;padding:16px 18px;background:var(--soft);color:var(--ink);text-decoration:none}.dmw .dm-entry a:hover{background:#e6eaf0}.dmw .dm-entry b{display:block}.dmw .dm-entry span{font-size:14px;color:#525d66}
+@media(max-width:860px){.dmw .dm-main ul.dm-entry{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="dmw" lang="ja"><header class="dm-head"><div><a class="dm-lang" lang="en" hreflang="en" href="/dopamine/en/usage/">English</a><p class="dm-name">ドーパミン（meetshorts）</p><h1>使い方</h1><p class="dm-lead">ふだんの操作は、ブラウザの管理画面で行います。録画を選び、候補を確かめ、動画にして、公開前チェックをする。この4つの流れです。</p></div></header><nav class="dm-nav" aria-label="ドーパミンの説明ページ"><a href="/dopamine/">概要</a><a href="/dopamine/safety/">安全に使うために</a><a href="/dopamine/install/">インストール</a><a href="/dopamine/setup/">初期設定</a><a href="/dopamine/usage/" aria-current=page>使い方</a><a href="/dopamine/settings/">設定とコマンド</a><a href="/dopamine/faq/">困ったとき</a></nav><div class="dm-body"><nav class="dm-toc" aria-label="このページの内容"><b>このページの内容</b><ul><li><a href="#usage-1">録画を選ぶ前に</a></li><li><a href="#usage-2">管理画面を開く</a></li><li><a href="#usage-3">1. 録画を選んで取り込む</a></li><li><a href="#usage-4">2. 候補を確かめて選ぶ</a></li><li><a href="#usage-5">3. 動画を作る</a></li><li><a href="#usage-6">4. 公開前チェックをする</a></li></ul></nav><div class="dm-main"><h2 id="usage-1">録画を選ぶ前に</h2><ul><li>参加者に、録画と動画への利用を伝えて同意を得ていますか。</li><li>画面に、顧客名、個人情報、パスワードが映っていませんか。画面の映り込みは自動で検出できません。</li><li>BGMを付ける場合、公開先と使い道に合った利用条件の曲を用意しましたか。</li></ul><p>詳しい確認事項は<a href="/dopamine/safety/">安全に使うために</a>にまとめています。</p><h2 id="usage-2">管理画面を開く</h2><p>2回目からは、この2行だけで始められます。</p><div class="dm-code"><pre>source ~/meetshorts/.venv/bin/activate
+meetshorts ui</pre></div><p>ブラウザで <code>http://127.0.0.1:8766</code> を開きます。この画面はお使いのMacの中だけで動き、ほかのパソコンからは見られません。終わるときは、ターミナルで <kbd>control</kbd> + <kbd>C</kbd> を押します。</p><h2 id="usage-3">1. 録画を選んで取り込む</h2><p>「Drive を確認」を押すと、ドライブにある録画が一覧に加わります。使いたい録画を選び、「取り込み＋文字起こし」を押してください。50分の録画で10〜20分ほどかかりますが、待つ間もほかの操作ができます。</p><figure class=""><img src="{{IMG:ui1}}" alt="録画一覧の画面。状態ごとの絞り込みと検索欄がある" loading="lazy"><figcaption>録画一覧。会議名だけでなく、発言の中の言葉でも探せます。画面の会議は架空のものです。</figcaption></figure><ul><li>手元のMP4は、ターミナルで <code>meetshorts points "ファイルの場所"</code> を実行すると一覧に加わります。</li><li>動画にしない会議は、理由を選んで「除外」できます。元のデータは残り、いつでも戻せます。</li></ul><h2 id="usage-4">2. 候補を確かめて選ぶ</h2><p>会議を開くと、左に元の録画、中央に文字起こし、右にAIが選んだ候補が並びます。「区間を再生」で実際の発言を聞き、使うものにチェックを付けます。</p><figure class=""><img src="{{IMG:ui2}}" alt="会議の作業画面。左に録画、中央に文字起こし、右に見どころの候補が並ぶ" loading="lazy"><figcaption>会議の作業画面。シークバーの下の色帯が候補、赤い線が要確認の箇所です。</figcaption></figure><div class="dm-table"><table><thead><tr><th>したいこと</th><th>操作</th></tr></thead><tbody><tr><td data-l="したいこと">開始と終了を直す</td><td data-l="操作">候補カードの ±0.5秒、±1秒のボタン、または秒数を入力</td></tr><tr><td data-l="したいこと">自分で場面を選ぶ</td><td data-l="操作">文字起こしの発言を <kbd>shift</kbd> を押しながらクリックし、「この範囲で候補を作る」</td></tr><tr><td data-l="したいこと">テンポを変える</td><td data-l="操作">「徹底カット」は要点だけに凝縮。「軽いカット」は言いよどみと長い間だけを削ります</td></tr><tr><td data-l="したいこと">要確認の候補を使う</td><td data-l="操作">赤い箇所を確認し、「機密箇所を確認した」にチェック</td></tr><tr><td data-l="したいこと">候補を選び直す</td><td data-l="操作">右上の「候補を出し直す」。AIの利用料がもう一度かかります</td></tr></tbody></table></div><h2 id="usage-5">3. 動画を作る</h2><p>「選択した○件を作成」を押します。Googleドライブと連携している場合は、マイドライブの「meetshorts 候補動画」に会議ごとのフォルダができ、「01_確認待ち」に入ります。連携していない場合は「作成後に Drive へ格納」のチェックを外してください。動画は設定フォルダの <code>work/会議名/clips/</code> に保存されます。</p><h2 id="usage-6">4. 公開前チェックをする</h2><p>左の「作成した動画」から1本ずつ開きます。用途を選び、項目をすべて確認すると「公開OK」を押せます。</p><figure class=""><img src="{{IMG:ui5}}" alt="公開前チェックの画面。左に動画、中央にカットの内容、右に確認項目がある" loading="lazy"><figcaption>公開前チェック。「元の発言を見る」で、カットする前の場面に戻って確かめられます。</figcaption></figure><div class="dm-table"><table><thead><tr><th>用途</th><th>確認する項目</th></tr></thead><tbody><tr><td data-l="用途">社内用</td><td data-l="確認する項目">機密・顧客情報が出ていない／意味が変わっていない</td></tr><tr><td data-l="用途">社外公開用</td><td data-l="確認する項目">意味／テロップの誤字／人名・社名／機密／音とBGM／元の録画との照合／出演者の同意／会議名・日時を社外に出してよいか</td></tr></tbody></table></div><div class="dm-note dm-warn"><strong>「公開OK」は、公開のボタンではありません</strong><p>動画がドライブの「02_公開OK」フォルダに移るだけです。YouTubeなどに投稿されることはありません。投稿は、確認が済んだ動画を使ってご自身で行ってください。</p></div><h3>続けて見る</h3><p>「連続再生」では、縦型動画を1本ずつ大きく再生しながら判定できます。</p><figure class=""><img src="{{IMG:ui4}}" alt="連続再生の画面。中央に縦型動画、右に確認項目が表示されている" loading="lazy"><figcaption>連続再生。上下のスクロールで次の動画へ進みます。</figcaption></figure><div class="dm-table"><table><thead><tr><th>キー</th><th>動作</th></tr></thead><tbody><tr><td data-l="キー"><kbd>↑</kbd> <kbd>↓</kbd></td><td data-l="動作">前の動画、次の動画</td></tr><tr><td data-l="キー"><kbd>space</kbd></td><td data-l="動作">再生、停止</td></tr><tr><td data-l="キー"><kbd>M</kbd></td><td data-l="動作">音声のオン、オフ</td></tr><tr><td data-l="キー"><kbd>A</kbd></td><td data-l="動作">公開OKにして次へ</td></tr><tr><td data-l="キー"><kbd>R</kbd></td><td data-l="動作">要修正にする</td></tr><tr><td data-l="キー"><kbd>D</kbd></td><td data-l="動作">Googleドライブで開く</td></tr></tbody></table></div><div class="dm-pager"><a href="/dopamine/setup/">前へ：初期設定</a><a href="/dopamine/settings/">次へ：設定とコマンド</a></div></div></div><section class="dm-cta"><h2>導入のご相談</h2><p>環境づくりや自社向けの調整を、個別のお見積もりで承ります。</p><p>メール：<a href="mailto:info@lifeones-sol.jp">info@lifeones-sol.jp</a><br>電話：<a href="tel:0368260269">03-6826-0269</a>（平日9:00〜18:00）</p></section></div>
+<script>(()=>{document.querySelectorAll('.dmw .dm-code').forEach(c=>{if(c.querySelector('button'))return;const en=c.closest('.dmw').lang==='en',t=en?['Copy','Copied','Select the text to copy']:['コピー','コピーしました','選択してコピーしてください'];const b=document.createElement('button');b.type='button';b.textContent=t[0];b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(c.querySelector('pre').textContent);b.textContent=t[1]}catch(e){b.textContent=t[2]}setTimeout(()=>b.textContent=t[0],1800)});c.append(b)})})();
+</script>
+<!-- /wp:html -->

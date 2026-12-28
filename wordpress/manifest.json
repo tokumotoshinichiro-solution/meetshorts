@@ -1,0 +1,142 @@
+[
+ {
+  "file": "ja_1_dopamine.html",
+  "lang": "ja",
+  "key": "dopamine",
+  "slug": "dopamine",
+  "parent": null,
+  "title": "会議の録画を、見たくなる縦型ショート動画に。｜ドーパミン",
+  "excerpt": "「ドーパミン」は、Google Meetなどの会議録画から見どころを選び、テロップとBGM付きの縦型ショート動画を作るオープンソースのツールです。お使いのMacと、自社のアカウントで動きます。",
+  "order": 0
+ },
+ {
+  "file": "ja_2_safety.html",
+  "lang": "ja",
+  "key": "safety",
+  "slug": "safety",
+  "parent": "ja",
+  "title": "安全に使うために｜ドーパミン",
+  "excerpt": "会議の録画には、社外に出せない情報が含まれます。データがどこに送られるかと、公開前に人が確かめることをまとめました。",
+  "order": 1
+ },
+ {
+  "file": "ja_3_install.html",
+  "lang": "ja",
+  "key": "install",
+  "slug": "install",
+  "parent": "ja",
+  "title": "インストール｜ドーパミン",
+  "excerpt": "Macに必要なソフトを入れ、ツールを動かせる状態にします。所要時間は15〜30分です。ターミナルに、上から順にコピーして貼り付けていけば進められます。",
+  "order": 2
+ },
+ {
+  "file": "ja_4_setup.html",
+  "lang": "ja",
+  "key": "setup",
+  "slug": "setup",
+  "parent": "ja",
+  "title": "初期設定｜ドーパミン",
+  "excerpt": "AIと文字起こしを使えるようにします。まず1本試すだけなら、Google Cloudの設定は要りません。",
+  "order": 3
+ },
+ {
+  "file": "ja_5_usage.html",
+  "lang": "ja",
+  "key": "usage",
+  "slug": "usage",
+  "parent": "ja",
+  "title": "使い方｜ドーパミン",
+  "excerpt": "ふだんの操作は、ブラウザの管理画面で行います。録画を選び、候補を確かめ、動画にして、公開前チェックをする。この4つの流れです。",
+  "order": 4
+ },
+ {
+  "file": "ja_6_settings.html",
+  "lang": "ja",
+  "key": "settings",
+  "slug": "settings",
+  "parent": "ja",
+  "title": "設定とコマンド｜ドーパミン",
+  "excerpt": "動画の長さ、見た目、BGM、機密の確認を自社に合わせて変えられます。初めは標準のままで問題ありません。",
+  "order": 5
+ },
+ {
+  "file": "ja_7_faq.html",
+  "lang": "ja",
+  "key": "faq",
+  "slug": "faq",
+  "parent": "ja",
+  "title": "困ったとき｜ドーパミン",
+  "excerpt": "画面に出たメッセージから、原因と直し方を探せます。",
+  "order": 6
+ },
+ {
+  "file": "en_1_dopamine.html",
+  "lang": "en",
+  "key": "dopamine",
+  "slug": "en",
+  "parent": "ja",
+  "title": "Turn meeting recordings into short videos people will watch.｜Dopamine",
+  "excerpt": "Dopamine is an open-source tool that finds the highlights in your meeting recordings and makes vertical short videos with captions and music. It runs on your Mac, with your own accounts.",
+  "order": 0
+ },
+ {
+  "file": "en_2_safety.html",
+  "lang": "en",
+  "key": "safety",
+  "slug": "safety",
+  "parent": "en",
+  "title": "Using it safely｜Dopamine",
+  "excerpt": "Meeting recordings contain information that should not leave your company. This page explains where your data goes and what a person needs to check before sharing.",
+  "order": 1
+ },
+ {
+  "file": "en_3_install.html",
+  "lang": "en",
+  "key": "install",
+  "slug": "install",
+  "parent": "en",
+  "title": "Install｜Dopamine",
+  "excerpt": "Install the software your Mac needs and get the tool running. It takes 15 to 30 minutes. Copy each block into Terminal, from top to bottom.",
+  "order": 2
+ },
+ {
+  "file": "en_4_setup.html",
+  "lang": "en",
+  "key": "setup",
+  "slug": "setup",
+  "parent": "en",
+  "title": "Setup｜Dopamine",
+  "excerpt": "Connect the AI and transcription services. You do not need Google Cloud if you just want to try one video.",
+  "order": 3
+ },
+ {
+  "file": "en_5_usage.html",
+  "lang": "en",
+  "key": "usage",
+  "slug": "usage",
+  "parent": "en",
+  "title": "How to use｜Dopamine",
+  "excerpt": "Day-to-day work happens in an admin screen in your browser. Pick a recording, review the highlights, make the video, and complete the checklist.",
+  "order": 4
+ },
+ {
+  "file": "en_6_settings.html",
+  "lang": "en",
+  "key": "settings",
+  "slug": "settings",
+  "parent": "en",
+  "title": "Settings and commands｜Dopamine",
+  "excerpt": "Adjust video length, look, music and review rules to suit your company. The defaults are fine to begin with.",
+  "order": 5
+ },
+ {
+  "file": "en_7_faq.html",
+  "lang": "en",
+  "key": "faq",
+  "slug": "faq",
+  "parent": "en",
+  "title": "Troubleshooting｜Dopamine",
+  "excerpt": "Find the cause and fix from the message you see.",
+  "order": 6
+ }
+]

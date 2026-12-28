@@ -1,0 +1,72 @@
+<!-- wp:html -->
+<style>body:has(.dmw) .article-header,body:has(.dmw) .breadcrumb,body:has(.dmw) .c-breadcrumb,body:has(.dmw) .mb-horizontal-nav{display:none!important}
+body:has(.dmw) .article{background:none;padding:0;margin:0;box-shadow:none;border:0}
+body:has(.dmw) .article-body{padding:0;margin:0}
+body:has(.dmw) .l-contents,body:has(.dmw) .l-content{padding-top:0;margin-top:0}
+body:has(.dmw) #wrapper{overflow-x:clip}
+body:has(.dmw) .grecaptcha-badge{visibility:hidden!important}
+.dmw{width:100vw;max-width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);position:relative}
+.dmw{--ink:#11161a;--gold:#b8955a;--gold-d:#80622d;--soft:#f1f3f7;--line:#d9dde3;color:var(--ink);background:#fff;font:16px/1.8 -apple-system,"Helvetica Neue","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;overflow-wrap:break-word}
+.dmw *{box-sizing:border-box;min-width:0}
+.dmw .dm-head{background:var(--ink);color:#fff;padding:clamp(32px,5vw,64px) max(4vw,16px)}
+.dmw .dm-hero{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;padding-bottom:0;overflow:hidden}
+.dmw .dm-heroimg{display:block;width:min(100%,330px);height:clamp(300px,40vw,470px);object-fit:cover;object-position:top;justify-self:center;border:6px solid #2b333a;border-bottom:0;border-radius:26px 26px 0 0;align-self:end;margin:0}
+.dmw .dm-name{color:#d9b97d;font-weight:700;margin:0 0 10px}
+.dmw h1{color:#fff;font-size:clamp(28px,4.4vw,46px);line-height:1.3;font-weight:700;margin:0 0 16px;padding:0;border:0;background:none;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+.dmw .dm-lead{color:#d5dbe0;font-size:17px;max-width:44em;margin:0}
+.dmw .dm-btns{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 clamp(28px,4vw,52px)}
+.dmw .dm-btn{background:var(--gold);color:var(--ink);font-weight:700;padding:13px 26px;text-decoration:none;border:1px solid var(--gold)}
+.dmw .dm-ghost{background:transparent;color:#fff;border-color:#8d979f}
+.dmw .dm-nav{display:flex;overflow-x:auto;border-bottom:1px solid var(--line);background:#fff;padding:0 max(4vw,8px)}
+.dmw .dm-nav a{flex:none;padding:14px 14px 11px;color:#3d474f;text-decoration:none;font-size:15px;border-bottom:3px solid transparent}
+.dmw .dm-nav a[aria-current]{color:var(--ink);font-weight:700;border-color:var(--gold)}
+.dmw .dm-body{max-width:1180px;margin:0 auto;padding:clamp(20px,4vw,48px) 20px;display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+.dmw .dm-body:has(.dm-toc){grid-template-columns:220px minmax(0,1fr);gap:48px}
+.dmw .dm-toc{align-self:start;position:sticky;top:90px;font-size:14px;line-height:1.6}
+.dmw .dm-toc ul{list-style:none;margin:8px 0 0;padding:0}.dmw .dm-toc li{margin:0;padding:0}
+.dmw .dm-toc a{display:block;padding:6px 0;color:#3d474f;text-decoration:none}.dmw .dm-toc a:hover{text-decoration:underline}
+.dmw .dm-main h2{font-size:clamp(22px,2.6vw,28px);line-height:1.45;font-weight:700;color:var(--ink);background:none;border:0;padding:0;margin:56px 0 16px;scroll-margin-top:90px}
+.dmw .dm-main>h2:first-child{margin-top:0}
+.dmw .dm-main h3{font-size:18px;line-height:1.5;font-weight:700;color:var(--ink);background:none;border:0;padding:0;margin:28px 0 8px}
+.dmw .dm-main p{margin:0 0 14px;max-width:46em}.dmw .dm-main ul{margin:0 0 18px;padding-left:1.3em;list-style:disc}.dmw .dm-main ul li{margin:5px 0;padding:0}
+.dmw .dm-main a,.dmw .dm-cta a{color:var(--gold-d);text-decoration:underline}
+.dmw code{font:.92em ui-monospace,Menlo,monospace;background:var(--soft);color:var(--ink);padding:2px 5px;border:0;border-radius:3px;overflow-wrap:anywhere}
+.dmw kbd{font:13px ui-monospace,Menlo,monospace;border:1px solid #aab2ba;border-bottom-width:2px;border-radius:4px;padding:1px 6px;background:#fff;color:var(--ink)}
+.dmw .dm-code{position:relative;margin:10px 0 16px;background:var(--ink);border-radius:4px}
+.dmw .dm-code pre{margin:0;padding:44px 16px 16px;background:none;border:0;color:#eef2f5;font:14px/1.7 ui-monospace,Menlo,monospace;overflow-x:auto;white-space:pre}
+.dmw .dm-code button{position:absolute;top:6px;right:8px;min-height:32px;padding:4px 12px;border:1px solid #5a656e;background:#232b31;color:#fff;border-radius:3px;font-size:13px;cursor:pointer}
+.dmw button:focus-visible,.dmw a:focus-visible,.dmw summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.dmw .dm-table{overflow-x:auto;margin:14px 0 24px}
+.dmw table{width:100%;border-collapse:collapse;border:0;font-size:15px;line-height:1.65;margin:0}
+.dmw th{background:var(--soft);color:var(--ink);text-align:left;font-weight:700;padding:10px 12px;border:0;border-bottom:2px solid var(--ink)}
+.dmw td{background:#fff;padding:11px 12px;border:0;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}.dmw td:first-child{font-weight:700;width:28%}
+.dmw figure{margin:22px 0 28px}.dmw figure img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.dmw figcaption,.dmw .dm-small{font-size:14px;color:#525d66;line-height:1.6;margin-top:8px}
+.dmw .dm-note{padding:16px 20px;margin:16px 0 20px;background:var(--soft)}.dmw .dm-note>strong{display:block;margin-bottom:4px}.dmw .dm-note p:last-child{margin:0}
+.dmw .dm-warn{background:#fdf1e3}.dmw .dm-ok{background:#eef5ee}
+.dmw ol.dm-steps{counter-reset:s;list-style:none;margin:16px 0 28px;padding:0}
+.dmw .dm-steps>li{counter-increment:s;position:relative;padding:0 0 22px 54px;margin:0}
+.dmw .dm-steps>li:before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--ink);color:#fff;font-weight:700;display:grid;place-items:center;line-height:1}
+.dmw .dm-steps>li:not(:last-child):after{content:"";position:absolute;left:17px;top:42px;bottom:6px;width:2px;background:var(--line)}
+.dmw .dm-steps>li>h3{margin:0 0 8px;padding-top:4px}
+.dmw ol.dm-flow{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin:26px 0 12px;padding:0;counter-reset:f}
+.dmw .dm-flow li{counter-increment:f;background:var(--soft);padding:18px 16px;margin:0 6px 0 0;font-size:14px;line-height:1.65}
+.dmw .dm-flow li:before{content:counter(f);display:block;color:var(--gold-d);font-size:26px;font-weight:700;line-height:1.2}
+.dmw .dm-flow b{display:block;font-size:16px;margin-bottom:4px}
+.dmw .dm-two{display:grid;grid-template-columns:1fr 1fr;gap:32px}.dmw .dm-two h3{margin-top:0}
+.dmw .dm-main ul.dm-index{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.dmw .dm-index a{display:block;height:100%;padding:16px 18px;border:1px solid var(--line);text-decoration:none;color:var(--ink)}.dmw .dm-index a:hover{border-color:var(--gold)}.dmw .dm-index b{display:block}.dmw .dm-index span{font-size:14px;color:#525d66}
+.dmw details{border-bottom:1px solid var(--line)}.dmw summary{padding:14px 0;font-weight:700;cursor:pointer}
+.dmw .dm-pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:48px;padding-top:20px;border-top:1px solid var(--line)}
+.dmw .dm-cta{background:var(--soft);padding:clamp(28px,4vw,48px) max(4vw,16px);text-align:center}.dmw .dm-cta h2{font-size:24px;margin:0 0 8px;padding:0;border:0;background:none;color:var(--ink)}.dmw .dm-cta p{margin:0 0 10px}
+@media(max-width:860px){.dmw .dm-body:has(.dm-toc){grid-template-columns:minmax(0,1fr);gap:28px}.dmw .dm-toc{position:static;background:var(--soft);padding:16px 18px}.dmw ol.dm-flow{grid-template-columns:1fr}.dmw .dm-flow li{margin:0 0 6px;padding:12px 16px 12px 54px;position:relative}.dmw .dm-flow li:before{position:absolute;left:18px;top:10px}.dmw .dm-main ul.dm-index{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.dmw .dm-hero{grid-template-columns:minmax(0,1fr)}.dmw .dm-btns{margin-bottom:4px}.dmw .dm-heroimg{height:300px;width:240px}.dmw .dm-two,.dmw .dm-main ul.dm-index{grid-template-columns:minmax(0,1fr)}.dmw thead{display:none}.dmw tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}.dmw td,.dmw td:first-child{display:block;width:auto;border:0;padding:3px 0}.dmw td+td:before{content:attr(data-l) "：";color:#525d66;font-size:13px}.dmw .dm-steps>li{padding-left:0}.dmw .dm-steps>li>h3{padding:4px 0 0 48px;min-height:38px}.dmw .dm-steps>li:not(:last-child):after{display:none}}
+.dmw .dm-lang{float:right;color:#fff;border:1px solid #8d979f;padding:4px 12px;font-size:14px;line-height:1.5;text-decoration:none}
+.dmw .dm-main ul.dm-entry{list-style:none;padding:0;margin:0 0 40px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.dmw .dm-main ul.dm-entry li{margin:0}
+.dmw .dm-entry a{display:block;height:100%;padding:16px 18px;background:var(--soft);color:var(--ink);text-decoration:none}.dmw .dm-entry a:hover{background:#e6eaf0}.dmw .dm-entry b{display:block}.dmw .dm-entry span{font-size:14px;color:#525d66}
+@media(max-width:860px){.dmw .dm-main ul.dm-entry{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="dmw" lang="ja"><header class="dm-head"><div><a class="dm-lang" lang="en" hreflang="en" href="/dopamine/en/faq/">English</a><p class="dm-name">ドーパミン（meetshorts）</p><h1>困ったとき・よくあるご質問</h1><p class="dm-lead">画面に出たメッセージから、原因と直し方を探せます。</p></div></header><nav class="dm-nav" aria-label="ドーパミンの説明ページ"><a href="/dopamine/">概要</a><a href="/dopamine/safety/">安全に使うために</a><a href="/dopamine/install/">インストール</a><a href="/dopamine/setup/">初期設定</a><a href="/dopamine/usage/">使い方</a><a href="/dopamine/settings/">設定とコマンド</a><a href="/dopamine/faq/" aria-current=page>困ったとき</a></nav><div class="dm-body"><nav class="dm-toc" aria-label="このページの内容"><b>このページの内容</b><ul><li><a href="#faq-1">メッセージから探す</a></li><li><a href="#faq-2">動画の仕上がりを直したい</a></li><li><a href="#faq-3">よくあるご質問</a></li><li><a href="#faq-4">不具合を知らせるときのお願い</a></li></ul></nav><div class="dm-main"><h2 id="faq-1">メッセージから探す</h2><div class="dm-table"><table><thead><tr><th>表示された内容</th><th>原因</th><th>直し方</th></tr></thead><tbody><tr><td data-l="表示された内容"><code>command not found: meetshorts</code></td><td data-l="原因">ツールの環境に入っていない</td><td data-l="直し方"><code>source ~/meetshorts/.venv/bin/activate</code> を実行</td></tr><tr><td data-l="表示された内容">ffmpeg が見つかりません</td><td data-l="原因">ffmpegがない、または場所が設定されていない</td><td data-l="直し方"><a href="/dopamine/install/">インストール</a>の3番目の手順をやり直す</td></tr><tr><td data-l="表示された内容"><code>No such filter: 'ass'</code></td><td data-l="原因">テロップを描けない通常版のffmpegが使われている</td><td data-l="直し方"><code>ffmpeg-full</code> を入れ、PATHの設定をしてターミナルを開き直す</td></tr><tr><td data-l="表示された内容">Google にログインしていません</td><td data-l="原因">ドライブへのログインがまだ</td><td data-l="直し方"><code>meetshorts auth</code> を実行</td></tr><tr><td data-l="表示された内容">OAuth クライアントのファイルがありません</td><td data-l="原因">JSONの場所か名前が違う</td><td data-l="直し方">設定フォルダに <code>client_secret.json</code> の名前で置く</td></tr><tr><td data-l="表示された内容"><code>Could not load the default credentials</code></td><td data-l="原因">文字起こし用のログインがない、または期限切れ</td><td data-l="直し方"><code>gcloud auth application-default login</code> を実行</td></tr><tr><td data-l="表示された内容"><code>403 PERMISSION_DENIED</code></td><td data-l="原因">APIが無効、請求先が未設定、または権限不足</td><td data-l="直し方">Google CloudのAPI、お支払い、権限を確認</td></tr><tr><td data-l="表示された内容"><code>authentication_error</code>（Claude）</td><td data-l="原因">APIキーが違う、または無効</td><td data-l="直し方"><code>.env</code> のキーを確認。前後に空白や引用符を入れない</td></tr><tr><td data-l="表示された内容">文字起こしが空でした</td><td data-l="原因">録画に音声が入っていない</td><td data-l="直し方">元の録画を再生して音を確認</td></tr><tr><td data-l="表示された内容">LLM の出力が途中で切れました</td><td data-l="原因">候補の数が多すぎる</td><td data-l="直し方"><code>highlights.count</code> や <code>points_count</code> を減らす</td></tr></tbody></table></div><h2 id="faq-2">動画の仕上がりを直したい</h2><div class="dm-table"><table><thead><tr><th>気になること</th><th>直し方</th></tr></thead><tbody><tr><td data-l="気になること">テンポが速すぎる</td><td data-l="直し方">「軽いカット」で作り直す</td></tr><tr><td data-l="気になること">テロップの社名が違う</td><td data-l="直し方"><code>dictionary.tsv</code> に登録し、動画を作り直す</td></tr><tr><td data-l="気になること">テロップが四角（□）になる</td><td data-l="直し方"><code>render.font_name</code> を、Macに入っている日本語フォント名にする</td></tr><tr><td data-l="気になること">BGMが付かない</td><td data-l="直し方"><code>bgm.dir</code> の場所と、雰囲気のフォルダに音源があるかを確認</td></tr><tr><td data-l="気になること">BGMが大きい</td><td data-l="直し方"><code>bgm.volume_db</code> を -18 など小さい値にする</td></tr><tr><td data-l="気になること">相手の返事が入らない</td><td data-l="直し方">Whisperでは話者を区別しないため、Chirp 3を使う</td></tr><tr><td data-l="気になること">録画が一覧に出ない</td><td data-l="直し方">ドライブで開けるかを確認。Meetの録画は名前に「Recording」が含まれるものを探します。違う名前なら <code>google.recording_query</code> を変更</td></tr></tbody></table></div><h2 id="faq-3">よくあるご質問</h2><details><summary>無料で使えますか？</summary><p>ツールは無料です。Claudeと、Chirp 3を使う場合はGoogle Cloudの利用料が、各社から直接請求されます。</p></details><details><summary>ZoomやTeamsの録画も使えますか？</summary><p>MP4ファイルとして保存した録画なら、手元のファイルとして読み込めます。ZoomやTeamsから自動で取り込む機能はありません。</p></details><details><summary>Windowsで使えますか？</summary><p>動作を確認しているのはMacだけです。Windowsでの手順はまだ用意していません。</p></details><details><summary>日本語以外の会議にも使えますか？</summary><p>日本語の会議を前提に作っています。テロップの区切り方や、削る言葉の一覧も日本語向けです。</p></details><details><summary>作った動画は自動で投稿されますか？</summary><p>されません。投稿は、公開前チェックを済ませた動画でご自身が行います。</p></details><details><summary>会社で改造したり、業務に使ったりできますか？</summary><p>はい。Apache License 2.0で公開しているため、業務での利用、改変、再配布ができます。再配布するときは、ライセンスの文書と著作権の表示を残してください。</p></details><details><summary>設定を手伝ってもらえますか？</summary><p>はい。環境づくり、自社向けの調整、社内ルールの整理を、個別のお見積もりで承ります。下の窓口からご相談ください。</p></details><h2 id="faq-4">不具合を知らせるときのお願い</h2><p>不具合は<a href="https://github.com/tokumotoshinichiro-solution/meetshorts/issues">GitHubのIssues</a>でお知らせください。書いた内容は誰でも読めます。表示されたメッセージ、実行した操作、macOSのバージョンをお知らせください。<strong>録画、文字起こし、APIキー、<code>.env</code> の中身は送らないでください。</strong></p><div class="dm-pager"><a href="/dopamine/settings/">前へ：設定とコマンド</a></div></div></div><section class="dm-cta"><h2>導入のご相談</h2><p>環境づくりや自社向けの調整を、個別のお見積もりで承ります。</p><p>メール：<a href="mailto:info@lifeones-sol.jp">info@lifeones-sol.jp</a><br>電話：<a href="tel:0368260269">03-6826-0269</a>（平日9:00〜18:00）</p></section></div>
+<script>(()=>{document.querySelectorAll('.dmw .dm-code').forEach(c=>{if(c.querySelector('button'))return;const en=c.closest('.dmw').lang==='en',t=en?['Copy','Copied','Select the text to copy']:['コピー','コピーしました','選択してコピーしてください'];const b=document.createElement('button');b.type='button';b.textContent=t[0];b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(c.querySelector('pre').textContent);b.textContent=t[1]}catch(e){b.textContent=t[2]}setTimeout(()=>b.textContent=t[0],1800)});c.append(b)})})();
+</script>
+<!-- /wp:html -->
