@@ -95,8 +95,8 @@
   "key": "terms",
   "slug": "terms-of-use",
   "parent": "ja",
-  "title": "ドーパミン（meetshorts）利用規約｜業務利用は無料、転売は不可",
-  "excerpt": "会議録画からショート動画を作るツール「ドーパミン（meetshorts）」の利用規約です。自社の業務での利用と改変は無料、転売や有償での提供はできません。試験的な公開のため、暫定版です。",
+  "title": "ドーパミン（meetshorts）利用規約｜業務利用は無料、転売と再配布は不可",
+  "excerpt": "会議録画からショート動画を作るツール「ドーパミン（meetshorts）」の利用規約です。自社の業務での利用と改変は無料、転売と再配布はできません。導入や設定の代行は有料でもできます。試験的な公開のため、暫定版です。",
   "order": 9
  },
  {
@@ -196,7 +196,7 @@
   "slug": "terms-of-use",
   "parent": "en",
   "title": "Dopamine (meetshorts) Terms of Use | Free for Work, No Resale",
-  "excerpt": "Terms of Use for Dopamine (meetshorts), the tool that turns meeting recordings into short videos. Free to use and modify for your own work. No resale. Provisional terms for a trial release.",
+  "excerpt": "Terms of Use for Dopamine (meetshorts), the tool that turns meeting recordings into short videos. Free to use and modify for your own work. No resale or redistribution. Provisional terms for a trial release.",
   "order": 9
  }
 ]
