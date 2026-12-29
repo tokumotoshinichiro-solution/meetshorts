@@ -4,7 +4,7 @@ English translation follows the Japanese text.
 
 # ドーパミン（meetshorts）利用規約
 
-版 0.1（暫定版）　制定日 2026年12月29日
+版 0.2（暫定版）　制定日 2026年12月29日
 
 ライフワンズソリューションズ株式会社（以下「当社」）は、動画作成ソフトウェア「ドーパミン（meetshorts）」（ソースコード、付属の文書と画像を含みます。以下「本ソフト」）の利用条件を、この利用規約（以下「本規約」）で定めます。
 
@@ -19,21 +19,21 @@ English translation follows the Japanese text.
 
 ## 第2条 利用できる範囲
 
-当社は、本規約を守る利用者に、次の行為を無償で許諾します。この許諾は非独占的なものです。
+当社は、本規約を守る利用者に、次の行為を無償で許諾します。この許諾は非独占的で、第三者に譲渡できません。
 
 1. 自社の業務、または個人の目的で、本ソフトを利用すること。営利目的の業務での利用を含みます。
 2. 前号の目的のために、本ソフトを複製し、改変すること。
-3. 第5条の条件に従い、本ソフトを無償で再配布すること。
+3. 第6条の条件に従い、第三者のために本ソフトの導入、設定、保守などを代行すること。対価を受け取る場合を含みます。
 
 ## 第3条 転売などの禁止
 
 利用者は、当社の書面（電子メールを含みます）による事前の許可なく、次の行為をしてはなりません。改変した本ソフトや、本ソフトの一部を使う場合も同じです。
 
-1. 本ソフトを、第三者に販売、有償で貸与、または有償で再配布すること。
-2. 本ソフトを、ほかの製品やサービスに組み込み、その製品やサービスを有償で提供すること。
-3. 本ソフトの機能を第三者が操作できるようにし、対価を得ること。クラウドサービスとしての提供を含みます。
-4. 第三者のために本ソフトの導入、設定、保守を行い、対価を得ること。
-5. 本規約、著作権の表示、利用規約への同意を確認する機能を、削除または無効にして第三者に渡すこと。
+1. 本ソフトを、第三者に販売または貸与すること。
+2. 本ソフトを、有償か無償かを問わず、第三者に再配布すること。くわしくは第5条で定めます。
+3. 本ソフトを、第三者に提供する製品やサービスに組み込むこと。
+4. 本ソフトの機能を第三者が操作できるようにし、対価を得ること。クラウドサービスとしての提供を含みます。第6条に従う代行は、これに当たりません。
+5. 本規約、著作権の表示、利用規約への同意を確認する機能を、削除または無効にすること。
 6. 法令に反する目的、または他人の権利を侵害する目的で利用すること。
 
 ## 第4条 作成した動画
@@ -41,52 +41,65 @@ English translation follows the Japanese text.
 1. 当社は、利用者が本ソフトで作成した動画について、権利を主張しません。
 2. 作成した動画は、広告などの営利目的にも利用できます。取引先の依頼で動画を作り、有償で納品することは、前条の禁止行為に当たりません。
 
-## 第5条 再配布
+## 第5条 再配布の禁止
 
-本ソフトを再配布する場合は、次の条件をすべて守ってください。
+1. 利用者は、有償か無償かを問わず、本ソフトの複製や改変したものを、第三者に渡し、送信し、または第三者が入手できる場所で公開してはなりません。
+2. 利用者と同じ団体の役員、従業員、およびその団体の業務に従事する方が、その団体の業務のために本ソフトを共有することは、再配布に当たりません。
+3. 本ソフトを第三者に紹介するときは、複製を渡さず、次の公式の配布元を案内してください。
+   - https://lifeones-sol.com/dopamine/
+   - https://github.com/tokumotoshinichiro-solution/meetshorts
+4. 本規約は、GitHubの利用規約がGitHubの利用者に認める範囲で、公式の配布元をGitHub上で閲覧すること、およびGitHubの機能でフォークすることを制限しません。フォークを、GitHubの外での配布や、本ソフトの提供に使うことはできません。
 
-1. 対価を受け取らないこと。
-2. 本規約と著作権の表示を付け、受け取る方にも本規約が適用されることを伝えること。
-3. 改変した場合は、改変したことを分かるように示すこと。
+## 第6条 導入や設定の代行
 
-## 第6条 利用者の責任
+1. 利用者は、第三者（以下「顧客」）が自ら本ソフトを利用するために、導入、設定、保守、操作の説明などの作業を代行し、その作業の対価を受け取ることができます。
+2. 本ソフトは、顧客が公式の配布元から入手し、顧客自身が本規約に同意してください。代行する方が、自分の持つ複製や改変したものを顧客に渡すことはできません。
+3. 顧客の依頼を受けて、代行する方が、顧客の管理するパソコンやサーバーに公式の配布元から直接ダウンロードする作業は、顧客による入手とみなします。この場合も、代行する方は、事前に顧客へ本規約を示し、顧客の同意を得てください。
+4. 代行する方は、顧客の依頼を受けて、顧客の環境にある本ソフトを、顧客が利用するために改変できます。
+5. 代行する方は、本ソフト自体の代金を受け取ってはなりません。また、当社の公式の代理店や提携先であるかのような表示をしてはなりません。
+6. 代行の内容と結果については、代行する方と顧客の間で解決してください。当社は責任を負いません。ただし、第9条第3項のただし書きに当たる場合を除きます。
+
+## 第7条 利用者の責任
 
 1. 会議を録画する前と、動画を共有または公開する前に、映る方と話す方から必要な同意を得てください。
 2. 本ソフトは、画面に映った顧客名、個人情報、パスワードを検出しません。動画を共有または公開する前に、必ず人が最後まで確認してください。
 3. 本ソフトは、利用者の設定に応じて、文字起こしの文章や音声を、利用者が契約する外部サービス（Anthropic、Googleなど）に送ります。各サービスの利用条件の確認と、利用料の支払いは、利用者が行ってください。
 4. BGMなど、利用者が用意した素材の権利は、利用者が確認してください。
 
-## 第7条 権利
+## 第8条 権利
 
 1. 本ソフトの著作権は、当社または正当な権利者にあります。本規約で明示したもの以外の権利は許諾しません。
 2. 本ソフトが利用する第三者のソフトウェアには、それぞれのライセンスが適用されます。
 3. 本規約は、当社の名称、ロゴ、商標の利用を許諾するものではありません。
 
-## 第8条 保証と責任
+## 第9条 保証と責任
 
 1. 本ソフトは現状のまま提供します。当社は、正確性、完全性、特定の目的への適合性、不具合がないこと、第三者の権利を侵害しないことを保証しません。
 2. 本ソフトは試験提供です。当社は、予告なく機能を変更し、または提供を終了することがあります。サポートや修正を行う義務は負いません。
 3. 当社は、本ソフトの利用または利用できないことで生じた損害について、責任を負いません。ただし、当社に故意または重大な過失がある場合、または法令で責任の免除が認められない場合は、この限りではありません。
 
-## 第9条 違反したとき
+## 第10条 違反したとき
 
 利用者が本規約に違反したときは、本規約による許諾は自動的に終了します。利用者は直ちに本ソフトの利用をやめ、すべての複製を削除してください。
 
-## 第10条 本規約の変更
+## 第11条 本規約の変更
 
 1. 本規約は暫定版です。当社は、本ソフトの新しい版を公開するときに、正式版の制定を含め、本規約を変更することがあります。
 2. 変更後の規約は、その規約を付けた版の本ソフトに適用します。利用者には、その版を使い始めるときに改めて同意を求めます。
 
-## 第11条 以前に公開した版
+## 第12条 以前に公開した版
 
-2026年12月28日にApache License 2.0で公開した版（コミット c63ff05）をすでに入手した方が、その版について持つ権利は、本規約によって変わりません。
+次の版をすでに入手した方が、その版について持つ権利は、本規約によって変わりません。
 
-## 第12条 準拠法と裁判所
+1. 2026年12月28日にApache License 2.0で公開した版（コミット c63ff05）
+2. 2026年12月29日に本規約の版0.1を付けて公開した版（コミット c3592a4 と 0e3ed5d）
+
+## 第13条 準拠法と裁判所
 
 1. 本規約には日本法を適用します。
 2. 本ソフトまたは本規約に関する紛争は、東京地方裁判所を第一審の専属的合意管轄裁判所とします。
 
-## 第13条 言語
+## 第14条 言語
 
 本規約は日本語を正文とします。ほかの言語の訳文と内容が異なる場合は、日本語を優先します。
 
@@ -98,7 +111,7 @@ English translation follows the Japanese text.
 
 # Dopamine (meetshorts) Terms of Use
 
-Version 0.1 (provisional), effective December 29, 2026
+Version 0.2 (provisional), effective December 29, 2026
 
 These Terms of Use ("Terms") are set by LifeOnes Solutions Ltd. (ライフワンズソリューションズ株式会社, "we" or "us") for the video creation software Dopamine (meetshorts), including its source code, documents and images (the "Software"). This is a translation. The Japanese text prevails.
 
@@ -113,21 +126,21 @@ These Terms of Use ("Terms") are set by LifeOnes Solutions Ltd. (ライフワン
 
 ## Article 2. What you may do
 
-If you follow these Terms, we grant you a non-exclusive permission, free of charge, to:
+If you follow these Terms, we grant you a non-exclusive, non-transferable permission, free of charge, to:
 
 1. Use the Software for your own organization's work or for personal purposes, including work done for profit.
 2. Copy and modify the Software for those purposes.
-3. Redistribute the Software free of charge under the conditions in Article 5.
+3. Install, set up and maintain the Software on behalf of third parties, including for payment, under the conditions in Article 6.
 
 ## Article 3. No resale
 
 Without our prior permission in writing (including email), you must not do any of the following. This also applies to modified versions and to parts of the Software.
 
-1. Sell the Software, rent it out for a fee, or redistribute it for a fee.
-2. Build the Software into another product or service that is provided for a fee.
-3. Let third parties operate the Software's functions in return for payment, including as a cloud service.
-4. Install, set up or maintain the Software for third parties in return for payment.
-5. Pass the Software to third parties with these Terms, the copyright notices or the function that asks users to agree to these Terms removed or disabled.
+1. Sell or rent out the Software to third parties.
+2. Redistribute the Software to third parties, whether for payment or free of charge. Article 5 gives the details.
+3. Build the Software into a product or service that you provide to third parties.
+4. Let third parties operate the Software's functions in return for payment, including as a cloud service. Work done under Article 6 is not covered by this item.
+5. Remove or disable these Terms, the copyright notices or the function that asks users to agree to these Terms.
 6. Use the Software for illegal purposes or to infringe the rights of others.
 
 ## Article 4. Videos you make
@@ -135,52 +148,65 @@ Without our prior permission in writing (including email), you must not do any o
 1. We claim no rights in the videos you make with the Software.
 2. You may use those videos commercially, including in advertising. Making a video at a client's request and delivering it for a fee is not prohibited by Article 3.
 
-## Article 5. Redistribution
+## Article 5. No redistribution
 
-If you redistribute the Software, you must:
+1. You must not give or send copies of the Software, or modified versions of it, to third parties, or publish them where third parties can obtain them, whether for payment or free of charge.
+2. Sharing the Software among the officers and employees of your organization, and others engaged in its work, for that organization's work is not redistribution.
+3. To recommend the Software to a third party, do not pass on a copy. Direct them to an official source:
+   - https://lifeones-sol.com/dopamine/en/
+   - https://github.com/tokumotoshinichiro-solution/meetshorts
+4. These Terms do not restrict viewing the official source on GitHub, or forking it with GitHub's functions, to the extent that GitHub's Terms of Service allow GitHub users to do so. You may not use a fork to distribute the Software outside GitHub or to provide it to others.
 
-1. Receive no payment for it.
-2. Include these Terms and the copyright notices, and tell recipients that these Terms apply to them.
-3. Clearly state that you changed it, if you did.
+## Article 6. Installation and setup for others
 
-## Article 6. Your responsibilities
+1. You may install, set up, maintain and explain the Software for a third party (the "Client") that will use it itself, and you may be paid for that work.
+2. The Client must obtain the Software from an official source and must itself agree to these Terms. You may not give the Client your own copy or a modified version.
+3. If, at the Client's request, you download the Software from an official source directly onto a computer or server managed by the Client, the Client is treated as having obtained it. You must still show the Client these Terms and get the Client's agreement first.
+4. At the Client's request, you may modify the Software in the Client's environment for the Client's own use.
+5. You must not charge for the Software itself, or present yourself as our official agent or partner.
+6. You and the Client are responsible for resolving matters about your work. We are not liable for it, except where the exception in Article 9, item 3 applies.
+
+## Article 7. Your responsibilities
 
 1. Get the necessary consent from the people seen and heard before you record a meeting and before you share or publish a video.
 2. The Software does not detect client names, personal data or passwords shown on screen. A person must check every video to the end before it is shared or published.
 3. Depending on your settings, the Software sends transcripts and audio to outside services you have contracts with, such as Anthropic and Google. You are responsible for checking their terms and paying their fees.
 4. You are responsible for the rights to music and other materials you supply.
 
-## Article 7. Rights
+## Article 8. Rights
 
 1. Copyright in the Software belongs to us or to its rightful owners. No rights are granted other than those stated in these Terms.
 2. Third-party software used by the Software is subject to its own licenses.
 3. These Terms do not grant permission to use our names, logos or trademarks.
 
-## Article 8. Warranty and liability
+## Article 9. Warranty and liability
 
 1. The Software is provided as is. We do not warrant that it is accurate, complete, fit for a particular purpose, free of defects or free of infringement.
 2. The Software is a trial release. We may change its features or stop providing it without notice. We have no duty to provide support or fixes.
 3. We are not liable for damage arising from the use of, or inability to use, the Software. This does not apply where we acted with intent or gross negligence, or where the law does not allow liability to be excluded.
 
-## Article 9. Breach
+## Article 10. Breach
 
 If you breach these Terms, the permission granted by them ends automatically. You must stop using the Software at once and delete all copies.
 
-## Article 10. Changes to these Terms
+## Article 11. Changes to these Terms
 
 1. These Terms are provisional. We may change them, or replace them with a final version, when we release a new version of the Software.
 2. The changed Terms apply to the version of the Software they come with. You will be asked to agree again when you start using that version.
 
-## Article 11. Earlier release
+## Article 12. Earlier release
 
-These Terms do not change the rights of anyone who already obtained the version released on December 28, 2026 under the Apache License 2.0 (commit c63ff05), with respect to that version.
+These Terms do not change the rights of anyone who already obtained one of these versions, with respect to that version:
 
-## Article 12. Governing law and court
+1. The version released on December 28, 2026 under the Apache License 2.0 (commit c63ff05)
+2. The versions released on December 29, 2026 with version 0.1 of these Terms (commits c3592a4 and 0e3ed5d)
+
+## Article 13. Governing law and court
 
 1. These Terms are governed by the laws of Japan.
 2. The Tokyo District Court has exclusive jurisdiction in the first instance over disputes about the Software or these Terms.
 
-## Article 13. Language
+## Article 14. Language
 
 The Japanese text is the official version. If a translation differs, the Japanese text prevails.
 

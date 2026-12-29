@@ -10,13 +10,14 @@ import sys
 from datetime import datetime
 from pathlib import Path
 
-TERMS_VERSION = "0.1"
+TERMS_VERSION = "0.2"
 TERMS_URL = "https://lifeones-sol.com/dopamine/terms-of-use/"
 
 SUMMARY = f"""ドーパミン（meetshorts）利用規約 版 {TERMS_VERSION}（暫定版）
 
   ・自社の業務や個人の目的で、無償で使えます。改変もできます。
-  ・本ソフトの転売、有償での提供はできません。改変したものも同じです。
+  ・転売はできません。無償でも、ほかの人への再配布はできません。改変したものも同じです。
+  ・導入や設定の代行は、有料でもできます。使う方が公式の配布元から入手し、規約に同意してください。
   ・動画を共有する前に、出演者の同意と内容を必ず確かめてください。
   ・試験提供のため無保証です。機能や規約は変わることがあります。
 

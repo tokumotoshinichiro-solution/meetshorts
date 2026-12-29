@@ -2,7 +2,7 @@
 
 [日本語](README.md) | [Full guide](https://lifeones-sol.com/dopamine/en/)
 
-> **Read the [Terms of Use](LICENSE) before you download.** You can use and modify the tool for your own work free of charge. You may not resell it or provide it for a fee. This is a trial release with provisional Terms, and both may change. By downloading, installing or using it, you agree to the Terms.
+> **Read the [Terms of Use](LICENSE) before you download.** You can use and modify the tool for your own work free of charge. You may not resell it or redistribute it, even free of charge. To recommend it, share a link to this page or the [official guide](https://lifeones-sol.com/dopamine/en/). This is a trial release with provisional Terms, and both may change. By downloading, installing or using it, you agree to the Terms.
 
 Turn meeting recordings (Google Meet or any MP4) into vertical short videos (1080×1920) with captions and background music. It runs on your own Mac.
 
@@ -81,7 +81,9 @@ pytest -q
 
 The [Dopamine (meetshorts) Terms of Use](LICENSE) apply. The Japanese text prevails.
 
-- **Allowed:** use for your own work, including for profit; modification for your own use; commercial use of the videos you make; free redistribution with the Terms attached.
-- **Not allowed without permission:** selling, renting or redistributing the tool for a fee; building it into a paid product or service; offering it as a paid cloud service; paid installation or maintenance for others.
+- **Allowed:** use for your own work, including for profit; modification for your own use; commercial use of the videos you make; installation, setup and maintenance for others, including for payment, if the client obtains the tool from an official source and agrees to the Terms.
+- **Not allowed without permission:** selling or renting out the tool; redistributing it, even free of charge or in modified form; building it into a product or service for third parties; offering it as a paid cloud service; removing the Terms or the agreement step.
 
-The source code is public, but the resale restriction means this is not open source as commonly defined.
+Viewing and forking on GitHub, as allowed by GitHub's Terms of Service, are not restricted.
+
+The source code is public, but the limits on resale and redistribution mean this is not open source as commonly defined.
